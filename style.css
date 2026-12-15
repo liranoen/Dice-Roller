@@ -1,0 +1,68 @@
+body{
+    background-color: hsl(248, 36%, 83%);
+    color: white;
+    text-align: center;
+}
+
+
+
+#diceContainer{
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 25px;
+    font-weight: bold;
+    background-color: hsl(248, 36%, 90%);
+    padding: 20px;
+    max-width: 350px;
+    margin: auto;
+    box-shadow: 5px 5px 15px hsla(0, 0%, 0%, 0.3);
+    will-change: transform, box-shadow, background-color;
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+                box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+                background-color 0.3s ease;
+}
+
+#diceContainer:hover {
+    background-color: hsl(248, 36%, 80%);
+    box-shadow: 5px 5px 15px hsla(0, 0%, 0%, 0.5);
+    transform: translateY(-6px) translateX(-6px) translateZ(-6px);
+}
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+    background-color: hsl(249, 73%, 36%);
+    border: none;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+button:hover {
+    background-color: hsl(249, 73%, 46%);
+}
+
+button:active {
+    background-color: hsl(249, 73%, 26%);
+}
+
+input[type="number"] {
+    border: solid 1px #ccc;
+    width: 70px;
+    padding: 10px;
+    font-size: 25px;
+    margin-left: 20px;
+    text-align: center;
+    background-color: white;
+    color: black;
+}
+
+#diceResult {
+  margin: 25px;
+}
+
+#diceImages img {
+  width: 150px;
+  margin: 5px;
+}
